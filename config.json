@@ -1,0 +1,5 @@
+{
+  "_comment": "cloud config for zenni-tech/injects. injected client.dll should fetch this URL at load.",
+  "enabled": true,
+  "version": 1
+}
